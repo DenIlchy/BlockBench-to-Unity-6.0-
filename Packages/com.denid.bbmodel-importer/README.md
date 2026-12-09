@@ -1,6 +1,6 @@
 # Blockbench BBModel Importer
 
-Imports [Blockbench](https://www.blockbench.net) `.bbmodel` files natively in the Unity Editor — the same workflow Unity gives `.blend` files. Drop a `.bbmodel` into `Assets/` and it imports as a model prefab with a skinned mesh, materials, textures, a Generic avatar, and animation clips. Saving the file in Blockbench re-imports automatically; double-clicking the asset opens it in Blockbench.
+Imports [Blockbench](https://www.blockbench.net) `.bbmodel` files natively in the Unity Editor â€” the same workflow Unity gives `.blend` files. Drop a `.bbmodel` into `Assets/` and it imports as a model prefab with a skinned mesh, materials, textures, a Generic avatar, and animation clips. Saving the file in Blockbench re-imports automatically; double-clicking the asset opens it in Blockbench.
 
 ## What you get
 
@@ -47,9 +47,9 @@ Elements: `cube` (per-face or box UV, rotation, inflate, mirror_uv), `mesh` (tri
 
 - Molang expressions in keyframes are not evaluated; non-constant expressions import as 0 with a warning.
 - Animated textures (`frame_time`) import as a static strip with a warning.
-- Element-level animators (mesh/bone-bound elements) are ignored — only group and locator/null-object animators produce curves.
+- Element-level animators (mesh/bone-bound elements) are ignored â€” only group and locator/null-object animators produce curves.
 - No IK, state-machine behaviour, vertex colors, smooth shading, or Bedrock-specific features.
-- Effect events invoke methods on `BlockbenchAnimationEvents` (root); sounds are not played and particles are not spawned automatically � subscribe to the component's UnityEvents/static events to handle them.
+- Effect events invoke methods on `BlockbenchAnimationEvents` (root); sounds are not played and particles are not spawned automatically — subscribe to the component's UnityEvents/static events to handle them.
 - The generated AnimatorController has no transitions or parameters; extract it for real gameplay use.
 
 ## Coordinate mapping

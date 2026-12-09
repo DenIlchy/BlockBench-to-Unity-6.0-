@@ -18,3 +18,16 @@
 - Root motion node setting.
 ### Changed
 - ScriptedImporter version bumped to 2 (reimports on update).
+
+## [0.3.0] - 2026-12-09
+### Changed (breaking)
+- Blender-style hierarchy replaces the single skinned mesh: groups become empty GameObjects directly under the model root, every cube/mesh element becomes its own GameObject (pivot at its Blockbench origin + rotation) with `MeshFilter` + `MeshRenderer` and its own `mesh_<uuid>` sub-asset.
+- Removed the `SkinnedMeshRenderer`, the `Mesh` sub-asset, the `Root` bone and the `rootBoneName` setting; animation curve paths no longer start with `Root/`.
+### Added
+- Shared `BBModel_Default` material for free-mesh faces without a texture (remappable).
+### Fixed
+- Inspector preview now renders and plays animations (it was showing the static prefab preview).
+- Preview clip popup works on every inspector tab.
+- Animated-texture warning only fires for real multi-frame textures (Blockbench writes `frame_time: 1` on every texture).
+- Inspector preview and scene preview window no longer slow the Editor down (cached asset lookups, repaint throttled to ~60 Hz, render only on repaint).
+- ScriptedImporter version bumped to 4 so existing assets reimport.
