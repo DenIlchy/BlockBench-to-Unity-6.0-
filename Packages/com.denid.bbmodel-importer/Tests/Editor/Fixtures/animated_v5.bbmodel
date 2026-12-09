@@ -1,0 +1,85 @@
+{
+  "meta": { "format_version": "5.0", "model_format": "free" },
+  "name": "animated",
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "c1", "type": "cube", "uuid": "c1uuid",
+      "from": [0, 0, 0], "to": [16, 16, 16], "origin": [0, 0, 0],
+      "faces": { "north": { "uv": [0, 0, 16, 16], "texture": 0 } }
+    }
+  ],
+  "outliner": [ { "uuid": "g1uuid", "children": ["c1uuid"] } ],
+  "groups": [
+    { "name": "g1", "uuid": "g1uuid", "origin": [0, 0, 0], "rotation": [0, 0, 0] }
+  ],
+  "textures": [
+    {
+      "name": "pink", "uuid": "tex0uuid",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAG0lEQVR4nGP4z9DwnxLMMGrAqAGjBvwfJgYAAAAAfh9oX8euAAAAAElFTkSuQmCC",
+      "width": 16, "height": 16
+    }
+  ],
+  "animations": [
+    {
+      "name": "move", "uuid": "animlin", "loop": "loop", "length": 1.0,
+      "animators": {
+        "g1uuid": {
+          "name": "g1", "type": "bone",
+          "keyframes": [
+            { "channel": "position", "time": 0.0, "interpolation": "linear",
+              "data_points": [ { "x": 0, "y": 0, "z": 0 } ] },
+            { "channel": "position", "time": 1.0, "interpolation": "linear",
+              "data_points": [ { "x": 16, "y": 0, "z": 0 } ] }
+          ]
+        }
+      }
+    },
+    {
+      "name": "stepped", "uuid": "animstep", "loop": "once", "length": 1.0,
+      "animators": {
+        "g1uuid": {
+          "name": "g1", "type": "bone",
+          "keyframes": [
+            { "channel": "rotation", "time": 0.0, "interpolation": "step",
+              "data_points": [ { "x": 0, "y": 0, "z": 0 } ] },
+            { "channel": "rotation", "time": 0.5, "interpolation": "step",
+              "data_points": [ { "x": 90, "y": 0, "z": 0 } ] }
+          ]
+        }
+      }
+    },
+    {
+      "name": "smooth", "uuid": "animcat", "loop": "once", "length": 1.0,
+      "animators": {
+        "g1uuid": {
+          "name": "g1", "type": "bone",
+          "keyframes": [
+            { "channel": "position", "time": 0.0, "interpolation": "catmullrom",
+              "data_points": [ { "x": 0, "y": 0, "z": 0 } ] },
+            { "channel": "position", "time": 0.5, "interpolation": "catmullrom",
+              "data_points": [ { "x": 8, "y": 0, "z": 0 } ] },
+            { "channel": "position", "time": 1.0, "interpolation": "catmullrom",
+              "data_points": [ { "x": 16, "y": 0, "z": 0 } ] }
+          ]
+        }
+      }
+    },
+    {
+      "name": "eased", "uuid": "animbez", "loop": "hold", "length": 1.0,
+      "animators": {
+        "g1uuid": {
+          "name": "g1", "type": "bone",
+          "keyframes": [
+            { "channel": "position", "time": 0.0, "interpolation": "bezier",
+              "data_points": [ { "x": 0, "y": 0, "z": 0 } ],
+              "bezier_right_time": [0.2, 0.2, 0.2], "bezier_right_value": [8, 0, 0] },
+            { "channel": "position", "time": 1.0, "interpolation": "bezier",
+              "data_points": [ { "x": 16, "y": 0, "z": 0 } ],
+              "bezier_left_time": [-0.2, -0.2, -0.2], "bezier_left_value": [-8, 0, 0] }
+          ]
+        }
+      }
+    }
+  ]
+}

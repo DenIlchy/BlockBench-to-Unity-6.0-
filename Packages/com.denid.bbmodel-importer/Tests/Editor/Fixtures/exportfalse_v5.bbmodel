@@ -1,0 +1,38 @@
+{
+  "meta": { "format_version": "5.0", "model_format": "free" },
+  "name": "exportfalse_v5",
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "c_hidden", "type": "cube", "uuid": "chuuid",
+      "from": [0, 0, 0], "to": [16, 16, 16], "origin": [8, 0, 0],
+      "faces": { "north": { "uv": [0, 0, 16, 16], "texture": 0 } }
+    },
+    {
+      "name": "c_root", "type": "cube", "uuid": "cruuid",
+      "from": [0, 16, 0], "to": [16, 32, 16], "origin": [8, 16, 0],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "east": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "west": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "up": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "down": { "uv": [0, 0, 16, 16], "texture": 0 }
+      }
+    }
+  ],
+  "outliner": [
+    { "uuid": "g1uuid", "children": ["chuuid"] },
+    "cruuid"
+  ],
+  "groups": [
+    { "name": "g1", "uuid": "g1uuid", "origin": [8, 0, 0], "rotation": [0, 0, 0], "export": false }
+  ],
+  "textures": [
+    {
+      "name": "pink", "uuid": "tex0uuid",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAG0lEQVR4nGP4z9DwnxLMMGrAqAGjBvwfJgYAAAAAfh9oX8euAAAAAElFTkSuQmCC",
+      "width": 16, "height": 16
+    }
+  ]
+}

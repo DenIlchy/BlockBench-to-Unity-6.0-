@@ -1,0 +1,31 @@
+{
+  "meta": { "format_version": "5.0", "model_format": "free" },
+  "name": "nested_v5",
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "c1", "type": "cube", "uuid": "c1uuid",
+      "from": [0, 0, 0], "to": [16, 16, 16], "origin": [8, 0, 0],
+      "faces": { "north": { "uv": [0, 0, 16, 16], "texture": 0 } }
+    },
+    {
+      "name": "c2", "type": "cube", "uuid": "c2uuid",
+      "from": [0, 16, 0], "to": [16, 32, 16], "origin": [8, 16, 0],
+      "faces": { "north": { "uv": [0, 0, 16, 16], "texture": 0 } }
+    }
+  ],
+  "outliner": [
+    { "uuid": "g1uuid", "children": ["c1uuid", { "uuid": "g2uuid", "children": ["c2uuid"] }] }
+  ],
+  "groups": [
+    { "name": "g1", "uuid": "g1uuid", "origin": [8, 0, 0], "rotation": [0, 0, 0] },
+    { "name": "g2", "uuid": "g2uuid", "origin": [8, 16, 0], "rotation": [0, 0, 0] }
+  ],
+  "textures": [
+    {
+      "name": "pink", "uuid": "tex0uuid",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAG0lEQVR4nGP4z9DwnxLMMGrAqAGjBvwfJgYAAAAAfh9oX8euAAAAAElFTkSuQmCC",
+      "width": 16, "height": 16
+    }
+  ]
+}

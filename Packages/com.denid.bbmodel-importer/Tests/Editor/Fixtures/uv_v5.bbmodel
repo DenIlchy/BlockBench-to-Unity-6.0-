@@ -1,0 +1,36 @@
+{
+  "meta": { "format_version": "5.0", "model_format": "free" },
+  "name": "uvcases",
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "rot90", "type": "cube", "uuid": "uvcube1",
+      "from": [0, 0, 0], "to": [16, 16, 16], "origin": [0, 0, 0],
+      "faces": {
+        "north": { "uv": [2, 4, 10, 8], "rotation": 90, "texture": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": 1 }
+      }
+    },
+    {
+      "name": "mirrored", "type": "cube", "uuid": "uvcube2",
+      "from": [0, 0, 0], "to": [16, 16, 16], "origin": [0, 0, 0],
+      "faces": {
+        "north": { "uv": [10, 4, 2, 8], "texture": 0 }
+      }
+    }
+  ],
+  "outliner": ["uvcube1", "uvcube2"],
+  "groups": [],
+  "textures": [
+    {
+      "name": "pink", "uuid": "tex0uuid",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAG0lEQVR4nGP4z9DwnxLMMGrAqAGjBvwfJgYAAAAAfh9oX8euAAAAAElFTkSuQmCC",
+      "width": 16, "height": 16
+    },
+    {
+      "name": "pink2", "uuid": "tex1uuid",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAG0lEQVR4nGP4z9DwnxLMMGrAqAGjBvwfJgYAAAAAfh9oX8euAAAAAElFTkSuQmCC",
+      "width": 16, "height": 16
+    }
+  ]
+}

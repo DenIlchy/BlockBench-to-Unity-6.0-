@@ -1,0 +1,15 @@
+{
+    "name": "Denid.BBModel.Editor",
+    "rootNamespace": "Denid.BBModel",
+    "references": [
+        "Denid.BBModel",
+        "Newtonsoft.Json"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true,
+    "noEngineReferences": false
+}

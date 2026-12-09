@@ -1,0 +1,50 @@
+{
+  "meta": { "format_version": "5.0", "model_format": "free" },
+  "name": "effects",
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "c1", "type": "cube", "uuid": "c1uuid",
+      "from": [0, 0, 0], "to": [16, 16, 16], "origin": [0, 0, 0],
+      "faces": { "north": { "uv": [0, 0, 16, 16], "texture": 0 } }
+    }
+  ],
+  "outliner": [ { "uuid": "g1uuid", "children": ["c1uuid"] } ],
+  "groups": [
+    { "name": "g1", "uuid": "g1uuid", "origin": [0, 0, 0], "rotation": [0, 0, 0] }
+  ],
+  "textures": [
+    {
+      "name": "pink", "uuid": "tex0uuid",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAG0lEQVR4nGP4z9DwnxLMMGrAqAGjBvwfJgYAAAAAfh9oX8euAAAAAElFTkSuQmCC",
+      "width": 16, "height": 16
+    }
+  ],
+  "animations": [
+    {
+      "name": "move", "uuid": "animfx", "loop": "loop", "length": 1.0,
+      "animators": {
+        "g1uuid": {
+          "name": "g1", "type": "bone",
+          "keyframes": [
+            { "channel": "position", "time": 0.0, "interpolation": "linear",
+              "data_points": [ { "x": 0, "y": 0, "z": 0 } ] },
+            { "channel": "position", "time": 1.0, "interpolation": "linear",
+              "data_points": [ { "x": 16, "y": 0, "z": 0 } ] }
+          ]
+        },
+        "effects": {
+          "name": "effects", "type": "effect",
+          "keyframes": [
+            { "channel": "sound", "time": 0.2, "uuid": "kfsnd",
+              "data_points": [ { "effect": "step", "file": "sounds/step.ogg" } ] },
+            { "channel": "particle", "time": 0.5, "uuid": "kfprt",
+              "data_points": [ { "effect": "poof", "locator": "loc", "script": "" } ] },
+            { "channel": "timeline", "time": 0.9, "uuid": "kftl",
+              "data_points": [ { "script": "v.x = 1;" } ] }
+          ]
+        }
+      }
+    }
+  ]
+}

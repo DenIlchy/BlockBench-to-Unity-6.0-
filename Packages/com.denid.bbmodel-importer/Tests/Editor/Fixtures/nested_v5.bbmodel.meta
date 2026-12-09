@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a06c5001577b01849b89c0a61ecb003a
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 402b4ecb1541f354390e5ed8e75056a2, type: 3}
+  pixelsPerUnit: 16
+  importAnimations: 1
+  sampleRate: 60
+  alphaCutoff: 0.5
+  filterMode: 0

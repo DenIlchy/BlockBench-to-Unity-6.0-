@@ -1,0 +1,12 @@
+{
+  "name": "com.denid.bbmodel-importer",
+  "version": "0.2.0",
+  "displayName": "Blockbench BBModel Importer",
+  "description": "Imports Blockbench .bbmodel files natively in the Unity Editor (geometry, textures, animations) the same way Unity handles .blend files.",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  },
+  "keywords": ["blockbench", "bbmodel", "model", "importer"],
+  "license": "MIT"
+}

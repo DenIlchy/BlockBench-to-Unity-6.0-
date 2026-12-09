@@ -1,0 +1,33 @@
+{
+  "meta": { "format_version": "5.0", "model_format": "free" },
+  "name": "quad",
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "quad", "type": "mesh", "uuid": "quaduuid",
+      "origin": [0, 0, 0],
+      "vertices": {
+        "a": [0, 0, 0],
+        "b": [16, 0, 0],
+        "c": [16, 16, 0],
+        "d": [0, 16, 0]
+      },
+      "faces": {
+        "f1": {
+          "uv": { "a": [0, 16], "b": [16, 16], "c": [16, 0], "d": [0, 0] },
+          "vertices": ["a", "b", "c", "d"],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": ["quaduuid"],
+  "groups": [],
+  "textures": [
+    {
+      "name": "pink", "uuid": "tex0uuid",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAG0lEQVR4nGP4z9DwnxLMMGrAqAGjBvwfJgYAAAAAfh9oX8euAAAAAElFTkSuQmCC",
+      "width": 16, "height": 16
+    }
+  ]
+}
